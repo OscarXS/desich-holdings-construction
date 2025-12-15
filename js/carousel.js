@@ -56,6 +56,35 @@ if ($(".tf-sw-slideshow").length > 0) {
             crossFade: true,
         };
     }
+
+    if (effect === "coverflow") {
+        swiperSlider.effect = "coverflow";
+        swiperSlider.centeredSlides = true;
+        swiperSlider.coverflowEffect = {
+            rotate: 12,
+            stretch: 0,
+            depth: 220,
+            modifier: 1.6,
+            slideShadows: true,
+        };
+    }
+
+    if (effect === "creative") {
+        swiperSlider.effect = "creative";
+        swiperSlider.creativeEffect = {
+            prev: {
+                translate: ['-120%', 0, -500],
+                rotate: [0, 0, -15],
+                opacity: 0.4,
+            },
+            next: {
+                translate: ['120%', 0, -500],
+                rotate: [0, 0, 15],
+                opacity: 0.4,
+            },
+        };
+    }
+
     var swiper = new Swiper(".tf-sw-slideshow", swiperSlider);
 }
 
